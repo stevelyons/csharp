@@ -5,7 +5,7 @@ public class Addition
    {
       // initialize int variables
       int x = 5;
-      int y = 19;
+      int y = 9;
       int z = 16;
       int a = x;
       int b = y;
