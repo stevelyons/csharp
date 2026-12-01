@@ -11,7 +11,7 @@ public class Addition
       int b = y;
       int c = z;
       int k = c;
-      int l = 15;
+      int l = 10;
       int m = l;
 
       Console.WriteLine(x);
