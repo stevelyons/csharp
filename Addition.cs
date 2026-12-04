@@ -23,7 +23,7 @@ public class Addition
       Console.WriteLine(y+x+6);
       Console.WriteLine(a+b+c+k);
       Console.WriteLine(a+z+5);
-      Console.WriteLine(k+a);
+      Console.WriteLine(k+u+b);
    }
    // the end of program
 }
