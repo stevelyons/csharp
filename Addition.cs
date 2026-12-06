@@ -11,7 +11,7 @@ public class Addition
       int b = y;
       int c = z;
       int k = c;
-      int l = 10;
+      int l = 100;
       int m = l;
       int u = 40;
 
