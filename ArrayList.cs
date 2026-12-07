@@ -12,9 +12,11 @@ public class ArrayList
       myArrayList.Add(50);
       // add 12 to the current array list
       myArrayList.Add(12);
-      // add 12 to the current array list
+      // add 89 to the current array list
       myArrayList.Add(89);      
-       // add 12 to the current array list
+      // add 61 to the current array list
       myArrayList.Add(61);  
+      // add 25 to the current array list
+      myArrayList.Add(25); 
   }
 } // end of the program
