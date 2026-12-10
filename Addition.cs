@@ -24,6 +24,8 @@ public class Addition
       Console.WriteLine(a+b+c+k);
       Console.WriteLine(a+z+5);
       Console.WriteLine(k+u+b);
+
+      
    }
    // the end of program
 }
