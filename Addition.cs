@@ -12,7 +12,7 @@ public class Addition
       int c = z;
       int k = c;
       int l = 10;
-      int m = l;
+      int m = l+m;
       int u = 40;
 
       Console.WriteLine(x);
