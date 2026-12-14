@@ -13,7 +13,7 @@ class ArrayLength
         // initialize the int array with 20 elements
         int[] arrayD = new int[20];
         // initialize the int array with 25 elements
-        int[] arrayE = new int[25];
+        int[] arrayE = new int[30];
     
         // get the length of the stay 
         int lengthA = arrayA.Length;
