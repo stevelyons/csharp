@@ -16,7 +16,7 @@ public class Array
       array[8] = 20;
       array[9] = 29;
       array[10] = 10;
-      array[11] = 1;
+      array[11] = 19;
       array[12] = 12;
       array[13] = 78;
       array[14] = 14;
