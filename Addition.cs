@@ -6,12 +6,12 @@ public class Addition
       // initialize int variables
       int x = 5;
       int y = 9;
-      int z = 20;
+      int z = 120;
       int a = x;
       int b = y;
       int c = z;
       int k = c;
-      int l = 10;
+      int l = 104;
       int m = l+m;
       int u = 40;
 
