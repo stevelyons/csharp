@@ -7,6 +7,8 @@ class AprilFool
     // april 
     // april who?
     int i = 0;
+  99
+    
   int k = 5;
   }
 }
