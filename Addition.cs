@@ -4,7 +4,7 @@ public class Addition
    public static void Main()
    {
       // initialize int variables
-      int x = 5;
+      int x = 50;
       int y = 90;
       int z = 120;
       int a = x;
