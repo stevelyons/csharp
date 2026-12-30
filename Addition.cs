@@ -14,6 +14,7 @@ public class Addition
       int l = 10;
       int m = l+c;
       int u = 70;
+      int w = 1;
 
       Console.WriteLine(x);
       Console.WriteLine(y);
